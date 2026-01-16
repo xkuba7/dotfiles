@@ -1,5 +1,5 @@
 -- Neo-tree is a Neovim plugin to browse the file system
--- https://github.com/nvim-neo-tree/neo-tree.nvim
+-- https://github.com/nvim-neo-tree/neo-tree.nvir
 
 return {
   'nvim-neo-tree/neo-tree.nvim',
